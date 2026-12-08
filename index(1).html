@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="p:domain_verify" content="5ff818071960b58402974476d0b8209f"/>
+    <title>scorpio&amp;co — Create your look. Curate your world.</title>
+    <meta name="description" content="scorpio&co — home decor, fashion, photography and trending tools. Create your look. Curate your world.">
+
+    <style>
+        :root {
+            --brand: #111111;      /* black */
+            --accent: #111111;     /* headings / dark text */
+            --bg: #ffffff;         /* white background */
+            --soft: #f4f4f4;       /* light gray sections */
+            --gray: #6b6b6b;       /* muted text */
+            --border: #e8e8e8;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'Helvetica Neue', 'Segoe UI', Arial, sans-serif;
+            background: var(--bg);
+            color: var(--accent);
+            line-height: 1.6;
+        }
+
+        /* ---------- Header ---------- */
+        header {
+            position: sticky; top: 0; z-index: 100;
+            background: #fff;
+            border-bottom: 1px solid var(--border);
+        }
+        nav {
+            max-width: 1200px; margin: 0 auto;
+            display: flex; align-items: center; justify-content: space-between;
+            padding: 18px 28px;
+        }
+        .logo {
+            font-size: 24px; font-weight: 800; letter-spacing: -1px;
+            text-transform: lowercase;
+        }
+        .logo span { color: var(--gray); font-weight: 400; }
+        .nav-links a {
+            margin-left: 28px; text-decoration: none; color: var(--accent);
+            font-weight: 600; font-size: 14px; text-transform: uppercase; letter-spacing: 1px;
+        }
+        .nav-links a:hover { color: var(--gray); }
+        @media (max-width: 700px) { .nav-links { display: none; } }
+
+        /* ---------- Hero ---------- */
+        .hero {
+            max-width: 1200px; margin: 0 auto;
+            padding: 100px 28px 80px; text-align: center;
+        }
+        .hero h1 {
+            font-size: clamp(38px, 6vw, 64px);
+            line-height: 1.05; letter-spacing: -2px; margin-bottom: 20px;
+            font-weight: 800;
+        }
+        .hero h1 em { font-style: italic; font-weight: 300; }
+        .hero p { font-size: 18px; color: var(--gray); max-width: 620px; margin: 0 auto 36px; }
+        .btn {
+            display: inline-block; background: var(--brand); color: #fff;
+            padding: 15px 44px; text-decoration: none;
+            font-weight: 700; font-size: 14px; text-transform: uppercase; letter-spacing: 2px;
+            transition: opacity .15s;
+        }
+        .btn:hover { opacity: .75; }
+
+        /* ---------- Marquee taglines ---------- */
+        .marquee {
+            background: var(--brand); color: #fff;
+            overflow: hidden; padding: 14px 0; white-space: nowrap;
+        }
+        .marquee-track {
+            display: inline-block;
+            animation: scroll 30s linear infinite;
+        }
+        .marquee span {
+            font-size: 14px; text-transform: uppercase; letter-spacing: 2px;
+            margin: 0 36px; font-weight: 600;
+        }
+        @keyframes scroll {
+            from { transform: translateX(0); }
+            to   { transform: translateX(-50%); }
+        }
+
+        /* ---------- Sections ---------- */
+        .section { max-width: 1200px; margin: 0 auto; padding: 70px 28px; }
+        .section-head {
+            display: flex; align-items: baseline; justify-content: space-between;
+            border-bottom: 1px solid var(--border);
+            padding-bottom: 14px; margin-bottom: 36px;
+        }
+        .section-head h2 { font-size: 30px; letter-spacing: -1px; text-transform: lowercase; }
+        .section-head a {
+            font-size: 13px; color: var(--gray); text-decoration: none;
+            text-transform: uppercase; letter-spacing: 1.5px; font-weight: 600;
+        }
+        .section-head a:hover { color: var(--brand); }
+
+        /* ---------- Masonry grid (black & white photography) ---------- */
+        .grid { columns: 3; column-gap: 16px; }
+        @media (max-width: 850px) { .grid { columns: 2; } }
+        @media (max-width: 500px) { .grid { columns: 1; } }
+        .card {
+            break-inside: avoid; margin-bottom: 16px;
+            background: #fff; border: 1px solid var(--border);
+            overflow: hidden; transition: opacity .2s;
+        }
+        .card:hover { opacity: .82; }
+        .card img { width: 100%; display: block; filter: grayscale(100%); }
+        .card .body { padding: 14px 16px; }
+        .card .body h3 { font-size: 15px; letter-spacing: -.2px; }
+        .card .body p { font-size: 12.5px; color: var(--gray); text-transform: uppercase; letter-spacing: 1px; margin-top: 2px; }
+
+        /* ---------- Categories strip ---------- */
+        .categories { background: var(--soft); }
+        .categories .section { padding-top: 70px; padding-bottom: 70px; }
+        .cat-row {
+            display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px;
+        }
+        @media (max-width: 850px) { .cat-row { grid-template-columns: repeat(2, 1fr); } }
+        .cat {
+            background: #fff; border: 1px solid var(--border);
+            padding: 44px 20px; text-align: center;
+        }
+        .cat .icon { font-size: 34px; margin-bottom: 14px; filter: grayscale(100%); }
+        .cat h3 { font-size: 15px; text-transform: uppercase; letter-spacing: 2px; margin-bottom: 8px; }
+        .cat p { font-size: 13.5px; color: var(--gray); }
+
+        /* ---------- Quote ---------- */
+        .quote { text-align: center; padding: 90px 28px; }
+        .quote p {
+            font-size: clamp(26px, 4vw, 40px); font-weight: 300; font-style: italic;
+            letter-spacing: -1px; max-width: 800px; margin: 0 auto;
+        }
+        .quote small {
+            display: block; margin-top: 22px; font-size: 13px;
+            text-transform: uppercase; letter-spacing: 3px; color: var(--gray);
+            font-style: normal;
+        }
+
+        /* ---------- Footer ---------- */
+        footer {
+            background: var(--brand); color: #bdbdbd;
+            text-align: center; padding: 44px 28px; font-size: 13px;
+        }
+        footer .logo { color: #fff; font-size: 22px; display: block; margin-bottom: 14px; }
+        footer a { color: #fff; text-decoration: none; margin: 0 12px; text-transform: uppercase; letter-spacing: 1.5px; font-size: 12px; }
+        footer p { margin-top: 18px; color: #7a7a7a; }
+    </style>
+</head>
+<body>
+
+<header>
+    <nav>
+        <span class="logo">scorpio<span>&amp;</span>co</span>
+        <div class="nav-links">
+            <a href="#decor">Home Decor</a>
+            <a href="#fashion">Fashion</a>
+            <a href="#photography">Photography</a>
+            <a href="#tools">Tools</a>
+        </div>
+    </nav>
+</header>
+
+<section class="hero">
+    <h1>Create your look.<br><em>Curate your world.</em></h1>
+    <p>Home decor, fashion, photography and the trending tools to make it all yours.
+    Redefining how you live, dress, and capture.</p>
+    <a class="btn" href="#decor">Explore the Edit</a>
+</section>
+
+<!-- Rotating brand taglines -->
+<div class="marquee">
+    <div class="marquee-track">
+        <span>Create your look. Curate your world.</span>
+        <span>Tools to create, style to inspire.</span>
+        <span>Bring your aesthetic into focus.</span>
+        <span>Upgrade your everyday aesthetic.</span>
+        <span>Create your look. Curate your world.</span>
+        <span>Tools to create, style to inspire.</span>
+        <span>Bring your aesthetic into focus.</span>
+        <span>Upgrade your everyday aesthetic.</span>
+    </div>
+</div>
+
+<!-- ============ HOME DECOR ============ -->
+<section class="section" id="decor">
+    <div class="section-head">
+        <h2>home decor</h2>
+        <a href="#">View all →</a>
+    </div>
+    <div class="grid">
+        <div class="card">
+            <img src="https://picsum.photos/seed/scorpio-decor1/500/640" alt="Minimal living room">
+            <div class="body"><h3>The Quiet Living Room</h3><p>minimal interiors</p></div>
+        </div>
+        <div class="card">
+            <img src="https://picsum.photos/seed/scorpio-decor2/500/420" alt="Monochrome bedroom">
+            <div class="body"><h3>Black &amp; White Bedroom</h3><p>sleep spaces</p></div>
+        </div>
+        <div class="card">
+            <img src="https://picsum.photos/seed/scorpio-decor3/500/560" alt="Statement lighting">
+            <div class="body"><h3>Statement Lighting</h3><p>finishing touches</p></div>
+        </div>
+        <div class="card">
+            <img src="https://picsum.photos/seed/scorpio-decor4/500/500" alt="Curated shelf styling">
+            <div class="body"><h3>Shelf Styling 101</h3><p>curated objects</p></div>
+        </div>
+        <div class="card">
+            <img src="https://picsum.photos/seed/scorpio-decor5/500/680" alt="Modern workspace">
+            <div class="body"><h3>The Focused Workspace</h3><p>work from home</p></div>
+        </div>
+        <div class="card">
+            <img src="https://picsum.photos/seed/scorpio-decor6/500/440" alt="Textured neutrals">
+            <div class="body"><h3>Texture in Neutrals</h3><p>layered calm</p></div>
+        </div>
+    </div>
+</section>
+
+<!-- ============ FASHION ============ -->
+<section class="section" id="fashion">
+    <div class="section-head">
+        <h2>fashion</h2>
+        <a href="#">View all →</a>
+    </div>
+    <div class="grid">
+        <div class="card">
+            <img src="https://picsum.photos/seed/scorpio-fashion1/500/620" alt="Capsule wardrobe">
+            <div class="body"><h3>The Capsule Wardrobe</h3><p>timeless dressing</p></div>
+        </div>
+        <div class="card">
+            <img src="https://picsum.photos/seed/scorpio-fashion2/500/460" alt="Monochrome outfit">
+            <div class="body"><h3>All-Black Everything</h3><p>street style</p></div>
+        </div>
+        <div class="card">
+            <img src="https://picsum.photos/seed/scorpio-fashion3/500/580" alt="Layered look">
+            <div class="body"><h3>Layer Like a Pro</h3><p>seasonal edits</p></div>
+        </div>
+        <div class="card">
+            <img src="https://picsum.photos/seed/scorpio-fashion4/500/400" alt="Accessories edit">
+            <div class="body"><h3>Accessories Edit</h3><p>details matter</p></div>
+        </div>
+        <div class="card">
+            <img src="https://picsum.photos/seed/scorpio-fashion5/500/640" alt="Minimal tailoring">
+            <div class="body"><h3>Sharp &amp; Simple</h3><p>modern tailoring</p></div>
+        </div>
+        <div class="card">
+            <img src="https://picsum.photos/seed/scorpio-fashion6/500/520" alt="Everyday uniform">
+            <div class="body"><h3>The Everyday Uniform</h3><p>effortless style</p></div>
+        </div>
+    </div>
+</section>
+
+<!-- ============ QUOTE BREAK ============ -->
+<section class="quote">
+    <p>"Bring your aesthetic into focus."</p>
+    <small>scorpio&amp;co</small>
+</section>
+
+<!-- ============ PHOTOGRAPHY ============ -->
+<section class="section" id="photography" style="padding-top:0;">
+    <div class="section-head">
+        <h2>photography</h2>
+        <a href="#">View all →</a>
+    </div>
+    <div class="grid">
+        <div class="card">
+            <img src="https://picsum.photos/seed/scorpio-photo1/500/660" alt="Moody portrait">
+            <div class="body"><h3>Shadow Play</h3><p>portrait series</p></div>
+        </div>
+        <div class="card">
+            <img src="https://picsum.photos/seed/scorpio-photo2/500/480" alt="Urban minimalism">
+            <div class="body"><h3>City in Mono</h3><p>urban frames</p></div>
+        </div>
+        <div class="card">
+            <img src="https://picsum.photos/seed/scorpio-photo3/500/600" alt="Still life">
+            <div class="body"><h3>Still Life Study</h3><p>everyday objects</p></div>
+        </div>
+        <div class="card">
+            <img src="https://picsum.photos/seed/scorpio-photo4/500/440" alt="Architecture detail">
+            <div class="body"><h3>Lines &amp; Light</h3><p>architecture</p></div>
+        </div>
+        <div class="card">
+            <img src="https://picsum.photos/seed/scorpio-photo5/500/560" alt="Texture close-up">
+            <div class="body"><h3>Texture Studies</h3><p>close-up series</p></div>
+        </div>
+        <div class="card">
+            <img src="https://picsum.photos/seed/scorpio-photo6/500/500" alt="Minimal landscape">
+            <div class="body"><h3>Quiet Landscapes</h3><p>open space</p></div>
+        </div>
+    </div>
+</section>
+
+<!-- ============ TRENDING TOOLS ============ -->
+<section class="categories" id="tools">
+    <div class="section">
+        <div class="section-head" style="border-color:#ddd;">
+            <h2>trending tools</h2>
+            <a href="#">Shop the edit →</a>
+        </div>
+        <div class="cat-row">
+            <div class="cat">
+                <div class="icon">📷</div>
+                <h3>Photo Tools</h3>
+                <p>Presets, lenses &amp; gear to capture your world in monochrome.</p>
+            </div>
+            <div class="cat">
+                <div class="icon">🛋️</div>
+                <h3>Decor Tools</h3>
+                <p>Planning kits and styling guides for a cohesive home.</p>
+            </div>
+            <div class="cat">
+                <div class="icon">🧵</div>
+                <h3>Style Tools</h3>
+                <p>Wardrobe editors, fabric care and fit-finder essentials.</p>
+            </div>
+            <div class="cat">
+                <div class="icon">✏️</div>
+                <h3>Create Tools</h3>
+                <p>Templates and moodboard makers to plan your next look.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <span class="logo">scorpio<span style="color:#888;">&amp;</span>co</span>
+    <div>
+        <a href="#">Pinterest</a>
+        <a href="#">Instagram</a>
+        <a href="#">Contact</a>
+    </div>
+    <p>© 2026 scorpio&amp;co — Upgrade your everyday aesthetic.</p>
+</footer>
+
+</body>
+</html>
