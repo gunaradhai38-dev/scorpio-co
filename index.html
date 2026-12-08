@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- ============================================================
+         PINTEREST CLAIM TAG — REQUIRED
+         Go to: Pinterest Business Hub → Settings → Claimed Accounts
+         Choose "Add HTML tag", then paste YOUR code below,
+         replacing YOUR_TAG_HERE.
+         ============================================================ -->
+    <meta name="p:domain_verify" content="YOUR_TAG_HERE">
+    <title>BrandName — Ideas, Inspiration & More</title>
+    <meta name="description" content="BrandName — discover ideas, inspiration and curated content.">
+
+    <!-- ============================================================
+         CUSTOMIZE YOUR COLORS HERE — change these 4 values and the
+         whole site's theme updates automatically.
+         ============================================================ -->
+    <style>
+        :root {
+            --brand: #e60023;      /* main brand color (buttons, accents) */
+            --accent: #2b2d42;     /* headings / dark text */
+            --bg: #fdf7f3;         /* page background */
+            --soft: #f5e6de;       /* soft section background */
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'Segoe UI', -apple-system, Roboto, sans-serif;
+            background: var(--bg);
+            color: var(--accent);
+            line-height: 1.6;
+        }
+
+        /* ---------- Header / Nav ---------- */
+        header {
+            position: sticky; top: 0; z-index: 100;
+            background: #fff;
+            box-shadow: 0 1px 6px rgba(0,0,0,.07);
+        }
+        nav {
+            max-width: 1100px; margin: 0 auto;
+            display: flex; align-items: center; justify-content: space-between;
+            padding: 16px 24px;
+        }
+        .logo { font-size: 26px; font-weight: 800; color: var(--brand); letter-spacing: -.5px; }
+        .nav-links a {
+            margin-left: 24px; text-decoration: none; color: var(--accent);
+            font-weight: 600; font-size: 15px;
+        }
+        .nav-links a:hover { color: var(--brand); }
+        @media (max-width: 640px) { .nav-links { display: none; } }
+
+        /* ---------- Hero ---------- */
+        .hero {
+            max-width: 1100px; margin: 0 auto;
+            padding: 90px 24px 70px; text-align: center;
+        }
+        .hero h1 { font-size: clamp(36px, 6vw, 60px); line-height: 1.1; margin-bottom: 18px; }
+        .hero h1 span { color: var(--brand); }
+        .hero p { font-size: 19px; color: #6d6360; max-width: 560px; margin: 0 auto 34px; }
+        .btn {
+            display: inline-block; background: var(--brand); color: #fff;
+            padding: 15px 38px; border-radius: 30px; text-decoration: none;
+            font-weight: 700; font-size: 16px; transition: transform .15s, box-shadow .15s;
+        }
+        .btn:hover { transform: translateY(-2px); box-shadow: 0 8px 20px rgba(230,0,35,.25); }
+
+        /* ---------- Pinterest-style grid ---------- */
+        .section { max-width: 1100px; margin: 0 auto; padding: 60px 24px; }
+        .section h2 { text-align: center; font-size: 34px; margin-bottom: 8px; }
+        .section .sub { text-align: center; color: #8a7f7c; margin-bottom: 40px; }
+        .grid {
+            columns: 3; column-gap: 18px;
+        }
+        @media (max-width: 800px) { .grid { columns: 2; } }
+        @media (max-width: 480px) { .grid { columns: 1; } }
+        .card {
+            break-inside: avoid; margin-bottom: 18px;
+            background: #fff; border-radius: 16px; overflow: hidden;
+            box-shadow: 0 2px 10px rgba(0,0,0,.06);
+            transition: transform .2s;
+        }
+        .card:hover { transform: translateY(-4px); }
+        .card img { width: 100%; display: block; }
+        .card .body { padding: 16px 18px; }
+        .card .body h3 { font-size: 17px; margin-bottom: 4px; }
+        .card .body p { font-size: 14px; color: #8a7f7c; }
+
+        /* ---------- About / features ---------- */
+        .features { background: var(--soft); }
+        .features .section { padding-top: 70px; padding-bottom: 70px; }
+        .feature-row {
+            display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px;
+        }
+        @media (max-width: 800px) { .feature-row { grid-template-columns: 1fr; } }
+        .feature {
+            background: #fff; border-radius: 16px; padding: 30px;
+            text-align: center; box-shadow: 0 2px 10px rgba(0,0,0,.05);
+        }
+        .feature .icon { font-size: 36px; margin-bottom: 12px; }
+        .feature h3 { margin-bottom: 8px; }
+        .feature p { font-size: 15px; color: #7a6f6c; }
+
+        /* ---------- Footer ---------- */
+        footer {
+            background: var(--accent); color: #cfc8c6;
+            text-align: center; padding: 34px 24px; font-size: 14px;
+        }
+        footer a { color: #fff; text-decoration: none; margin: 0 10px; }
+    </style>
+</head>
+<body>
+
+<header>
+    <nav>
+        <span class="logo">BrandName</span>
+        <div class="nav-links">
+            <a href="#ideas">Ideas</a>
+            <a href="#about">About</a>
+            <a href="#contact">Contact</a>
+        </div>
+    </nav>
+</header>
+
+<!-- ============ HERO — edit your headline & tagline here ============ -->
+<section class="hero">
+    <h1>Discover Ideas Worth <span>Saving</span></h1>
+    <p>Your tagline goes here — one short sentence that tells visitors what your site is about and why they'll love it.</p>
+    <a class="btn" href="#ideas">Start Exploring</a>
+</section>
+
+<!-- ============ PIN-STYLE GRID — swap image URLs & captions ============ -->
+<section class="section" id="ideas">
+    <h2>Latest Ideas</h2>
+    <p class="sub">Fresh inspiration, curated for you</p>
+    <div class="grid">
+        <div class="card">
+            <img src="https://picsum.photos/seed/idea1/400/520" alt="Idea 1">
+            <div class="body"><h3>Idea Title One</h3><p>Short description of this idea.</p></div>
+        </div>
+        <div class="card">
+            <img src="https://picsum.photos/seed/idea2/400/360" alt="Idea 2">
+            <div class="body"><h3>Idea Title Two</h3><p>Short description of this idea.</p></div>
+        </div>
+        <div class="card">
+            <img src="https://picsum.photos/seed/idea3/400/600" alt="Idea 3">
+            <div class="body"><h3>Idea Title Three</h3><p>Short description of this idea.</p></div>
+        </div>
+        <div class="card">
+            <img src="https://picsum.photos/seed/idea4/400/440" alt="Idea 4">
+            <div class="body"><h3>Idea Title Four</h3><p>Short description of this idea.</p></div>
+        </div>
+        <div class="card">
+            <img src="https://picsum.photos/seed/idea5/400/560" alt="Idea 5">
+            <div class="body"><h3>Idea Title Five</h3><p>Short description of this idea.</p></div>
+        </div>
+        <div class="card">
+            <img src="https://picsum.photos/seed/idea6/400/400" alt="Idea 6">
+            <div class="body"><h3>Idea Title Six</h3><p>Short description of this idea.</p></div>
+        </div>
+    </div>
+</section>
+
+<!-- ============ ABOUT / FEATURES ============ -->
+<section class="features" id="about">
+    <div class="section">
+        <h2>Why BrandName?</h2>
+        <p class="sub">What makes your site special</p>
+        <div class="feature-row">
+            <div class="feature">
+                <div class="icon">✨</div>
+                <h3>Curated Quality</h3>
+                <p>Every idea is hand-picked and reviewed so you only see the best.</p>
+            </div>
+            <div class="feature">
+                <div class="icon">🚀</div>
+                <h3>Fresh Weekly</h3>
+                <p>New inspiration added every week — there's always something new.</p>
+            </div>
+            <div class="feature">
+                <div class="icon">💡</div>
+                <h3>Made to Save</h3>
+                <p>Pin your favorites and build your own collection of ideas.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<footer id="contact">
+    <p>© 2026 BrandName. All rights reserved.</p>
+    <p style="margin-top:10px;"><a href="#">Instagram</a> · <a href="#">Pinterest</a> · <a href="#">Email Us</a></p>
+</footer>
+
+</body>
+</html>
